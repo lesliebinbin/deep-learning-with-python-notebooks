@@ -1,0 +1,54 @@
+[project]
+name = "yolo-related"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "ipython",
+    "ipykernel",
+    "jupyter",
+    "nbconvert",
+    "numpy",
+    "pandas",
+    "matplotlib",
+    "tqdm",
+    "tensorboard",
+    "scikit-learn",
+    "pydicom",
+    "scikit-image",
+    "label-studio",
+    "keras",
+    "keras-hub",
+    "torch",
+    "torchvision",
+    "torchaudio",
+    "jax",
+    "tensorflow-cpu",
+]
+
+[tool.uv.sources]
+pydicom = [{ index = "simple" }]
+torch = [{ index = "pytorch-cu128" }]
+torchvision = [{ index = "pytorch-cu128" }]
+torchaudio = [{ index = "pytorch-cu128" }]
+ipython = [{ index = "simple" }]
+ipykernel = [{ index = "simple" }]
+numpy = [{ index = "simple" }]
+pandas = [{ index = "simple" }]
+matplotlib = [{ index = "simple" }]
+tqdm = [{ index = "simple" }]
+ultralytics = [{ index = "simple" }]
+opencv-python = [{ index = "simple" }]
+keras = [{ index = "simple" }]
+keras-hub = [{ index = "simple" }]
+
+[[tool.uv.index]]
+name = "simple"
+url = "https://pypi.org/simple"
+explicit = true
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
